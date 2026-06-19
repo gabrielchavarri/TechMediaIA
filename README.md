@@ -46,3 +46,4 @@ streamlit run app.py
 ## Nota sobre API
 La versión generativa requiere una API key activa y cuota disponible. Si no existe cuota, se debe usar el modo local sin API.
 # TechMediaIA
+# TechMediaIA
