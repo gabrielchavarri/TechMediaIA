@@ -3,7 +3,7 @@
 ## Integrantes
 - Gabriel Chavarria Barquero
 - Jimena Segura Mendez
-
+- Abraham Rojas Duarte
 ## Curso
 Soporte Técnico - UNA
 Profesor: Ronny Villalobos Garita
